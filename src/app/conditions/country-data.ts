@@ -272,7 +272,6 @@ export const russianSpeakingCountries: string[] = [
 
 export const spanishSpeakingCountries: string[] = [
     'AR', // Argentina
-    'BZ', // Belize
     'BO', // Bolivia (Plurinational State of)
     'CL', // Chile
     'CO', // Colombia
@@ -282,7 +281,6 @@ export const spanishSpeakingCountries: string[] = [
     'EC', // Ecuador
     'SV', // El Salvador
     'GQ', // Equatorial Guinea
-    'GU', // Guam
     'GT', // Guatemala
     'HN', // Honduras
     'MX', // Mexico
@@ -318,7 +316,6 @@ export const germanSpeakingCountries: string[] = [
     'LI', // Liechtenstein
     'LU', // Luxembourg
     'CH', // Switzerland
-    'VA', // Vatican City
 ];
 
 export const frenchSpeakingCountries: string[] = [
@@ -349,7 +346,6 @@ export const frenchSpeakingCountries: string[] = [
     'LB', // Lebanon
     'LU', // Luxembourg
     'MG', // Madagascar
-    'ML', // Mali
     'MQ', // Martinique
     'YT', // Mayotte
     'MC', // Monaco
@@ -365,7 +361,6 @@ export const frenchSpeakingCountries: string[] = [
     'CH', // Switzerland
     'TG', // Togo
     'VU', // Vanuatu
-    'VA', // Vatican City
     'WF', // Wallis and Futuna
 ];
 
@@ -608,7 +603,6 @@ export const independentAfter1Jan90Countries: string[] = [
     'UA', // Ukraine — 1991 (USSR)
     'UZ', // Uzbekistan — 1991 (USSR)
     'XK', // Kosovo — 2008
-    'YE', // Yemen — 1990 (unification of North and South Yemen)
 ];
 
 // Countries crossed by the Prime Meridian (0° longitude)
@@ -695,7 +689,11 @@ export const above3KmCountries: string[] = [
     'NZ', 'OM', 'PE', 'PG', 'PK', 'RU', 'RW', 'SA', 'SD', 'SS',
     'TD', 'TJ', 'TR', 'TW', 'TZ', 'UG', 'US', 'UZ', 'VE', 'VN',
     'YE', 'ZA', 'LB',
-    'AZ', 'TM', 'DO'
+    'AZ', 'TM', 'DO',
+    'PA', // Panama (Volcan Baru 3,475 m)
+    'GQ', // Equatorial Guinea (Pico Basile 3,011 m)
+    'AQ', // Antarctica (Vinson Massif 4,892 m)
+    'RE'  // Reunion (Piton des Neiges 3,071 m)
 ];
 
 // Sovereign monarchies (kingdoms, principalities, sultanates, emirates,
@@ -776,7 +774,6 @@ export const danubeCountries: string[] = [
     'HU', // Hungary
     'HR', // Croatia
     'RS', // Serbia
-    'BA', // Bosnia and Herzegovina
     'BG', // Bulgaria
     'RO', // Romania
     'MD', // Moldova
